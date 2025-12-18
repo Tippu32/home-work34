@@ -1,0 +1,25 @@
+from tkinter import *
+root=Tk()
+root.title("New account")
+root.geometry("400x400")
+frame=Frame(master=root,height=200,width=360,bg="blue")
+lbl1=Label(frame,text="Number2",bg="light blue",fg="white",width=12)
+lbl2=Label(frame,text="Number2",bg="light blue",fg="white",width=12)
+name_entry=Entry(frame)
+mail_entry=Entry(frame)
+def display():
+    name=name_entry.get()
+    greet=name*mail_entry
+    message="\nThis was the product."
+    textbox.insert(END,greet)
+    textbox.insert(END,message)
+textbox=Text(bg="grey",fg="black")
+btn=Button(text="Get product",command=display,bg="red")
+frame.place(x=20,y=0)
+lbl1.place(x=20,y=20)
+name_entry.place(x=150,y=20)
+lbl2.place(x=20,y=80)
+mail_entry.place(x=150,y=80)
+btn.place(x=130,y=210)
+textbox.place(y=250)
+root.mainloop()
